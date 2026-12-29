@@ -1,0 +1,106 @@
+:root {
+    --ag-primary: #0d6efd;
+    --ag-primary-dark: #0a4ec2;
+    --ag-bg-light: #f4f7fb;
+    --ag-surface: #ffffff;
+    --ag-text-dark: #1e293b;
+    --ag-text-muted: #64748b;
+    --ag-border: #e2e8f0;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--ag-bg-light);
+    color: var(--ag-text-dark);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: var(--ag-primary) !important;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #0a4ec2 0%, #0d6efd 55%, #3b82f6 100%);
+    color: #ffffff;
+    padding: 5rem 0;
+    border-bottom-left-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+}
+
+.card-modern {
+    background: var(--ag-surface);
+    border: 1px solid var(--ag-border);
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-modern:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(13, 110, 253, 0.12);
+}
+
+.category-select-card {
+    cursor: pointer;
+    border: 2px solid var(--ag-border);
+    border-radius: 1rem;
+    transition: all 0.2s ease;
+}
+
+.category-select-card.active, .category-select-card:hover {
+    border-color: var(--ag-primary);
+    background-color: #eff6ff;
+}
+
+.drop-zone {
+    border: 2px dashed #93c5fd;
+    border-radius: 1rem;
+    background-color: #f8fafc;
+    padding: 2.5rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.drop-zone.dragover {
+    border-color: var(--ag-primary);
+    background-color: #eff6ff;
+}
+
+.score-circle {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 2.25rem;
+    margin: 0 auto;
+    border: 10px solid #e2e8f0;
+}
+
+.score-high { border-color: #198754; color: #198754; }
+.score-medium { border-color: #ffc107; color: #b45309; }
+.score-low { border-color: #dc3545; color: #dc3545; }
+
+.step-badge {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #eff6ff;
+    color: var(--ag-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+@media print {
+    .no-print { display: none !important; }
+    body { background: #ffffff !important; }
+    .card-modern { box-shadow: none !important; border: 1px solid #cbd5e1 !important; }
+}
